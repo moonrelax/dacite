@@ -64,4 +64,4 @@ not affiliated with it.
 
 ## License
 
-MIT
+Source-available — view and study only. See [LICENSE](LICENSE).
